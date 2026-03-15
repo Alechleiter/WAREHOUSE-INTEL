@@ -1,0 +1,179 @@
+TARGET CITIES FOR GOOGLE PLACES WAREHOUSE SEARCH
+=================================================
+These are the cities in our Industrial & Warehouse parcel dataset.
+Search Google Places for warehouses/distribution centers in these cities.
+
+Top 30 cities by parcel count (focus on these first):
+-----------------------------------------------------
+1. Los Angeles, CA (1,243 parcels)
+2. Riverside, CA (612 parcels)
+3. Corona, CA (454 parcels)
+4. Vernon, CA (331 parcels)
+5. Carson, CA (323 parcels)
+6. Santa Fe Springs, CA (309 parcels)
+7. Industry / City of Industry, CA (480 parcels)
+8. Compton, CA (224 parcels)
+9. Commerce, CA (259 parcels)
+10. Mira Loma, CA (159 parcels)
+11. Perris, CA (170 parcels)
+12. Torrance, CA (147 parcels)
+13. Temecula, CA (134 parcels)
+14. Pomona, CA (122 parcels)
+15. Long Beach, CA (111 parcels)
+16. Indio, CA (104 parcels)
+17. Gardena, CA (104 parcels)
+18. Cerritos, CA (101 parcels)
+19. Santa Clarita, CA (92 parcels)
+20. Moreno Valley, CA (88 parcels)
+21. La Mirada, CA (86 parcels)
+22. Irwindale, CA (72 parcels)
+23. Murrieta, CA (70 parcels)
+24. Burbank, CA (60 parcels)
+25. South Gate, CA (58 parcels)
+26. Valencia, CA (54 parcels)
+27. Pico Rivera, CA (53 parcels)
+28. Rancho Dominguez, CA (55 parcels)
+29. Lake Elsinore, CA (52 parcels)
+30. Montebello, CA (52 parcels)
+
+All cities (clean names for Google Places search):
+--------------------------------------------------
+Acton, CA
+Agoura Hills, CA
+Alhambra, CA
+Anza, CA
+Arcadia, CA
+Artesia, CA
+Azusa, CA
+Baldwin Park, CA
+Banning, CA
+Beaumont, CA
+Bell, CA
+Bell Gardens, CA
+Bellflower, CA
+Blythe, CA
+Burbank, CA
+Cabazon, CA
+Calabasas, CA
+Calimesa, CA
+Canoga Park, CA
+Canyon Country, CA
+Canyon Lake, CA
+Carson, CA
+Castaic, CA
+Cathedral City, CA
+Cerritos, CA
+Chatsworth, CA
+Chino, CA
+City of Industry, CA
+Claremont, CA
+Coachella, CA
+Commerce, CA
+Compton, CA
+Corona, CA
+Covina, CA
+Cudahy, CA
+Culver City, CA
+Desert Hot Springs, CA
+Diamond Bar, CA
+Dominguez, CA
+Downey, CA
+Duarte, CA
+Eastvale, CA
+El Monte, CA
+El Segundo, CA
+Gardena, CA
+Glendale, CA
+Glendora, CA
+Harbor City, CA
+Hawaiian Gardens, CA
+Hawthorne, CA
+Hemet, CA
+Homeland, CA
+Huntington Park, CA
+Idyllwild, CA
+Indio, CA
+Industry, CA
+Inglewood, CA
+Irwindale, CA
+Jurupa Valley, CA
+La Mirada, CA
+La Puente, CA
+La Verne, CA
+Lake Elsinore, CA
+Lakewood, CA
+Lancaster, CA
+Long Beach, CA
+Los Angeles, CA
+Lynwood, CA
+Malibu, CA
+Manhattan Beach, CA
+March Air Reserve Base, CA
+Maywood, CA
+Mecca, CA
+Menifee, CA
+Mira Loma, CA
+Monrovia, CA
+Montebello, CA
+Monterey Park, CA
+Moreno Valley, CA
+Murrieta, CA
+Newhall, CA
+Norco, CA
+North Hollywood, CA
+North Palm Springs, CA
+Northridge, CA
+Norwalk, CA
+Nuevo, CA
+Pacoima, CA
+Palm Desert, CA
+Palm Springs, CA
+Palmdale, CA
+Panorama City, CA
+Paramount, CA
+Pasadena, CA
+Perris, CA
+Pico Rivera, CA
+Pomona, CA
+Rancho Dominguez, CA
+Redondo Beach, CA
+Ripley, CA
+Riverside, CA
+Rosemead, CA
+Rowland Heights, CA
+San Dimas, CA
+San Fernando, CA
+San Gabriel, CA
+San Jacinto, CA
+San Pedro, CA
+Santa Clarita, CA
+Santa Fe Springs, CA
+Santa Monica, CA
+Sherman Oaks, CA
+Signal Hill, CA
+South El Monte, CA
+South Gate, CA
+South Pasadena, CA
+Sun Valley, CA
+Sunland, CA
+Sylmar, CA
+Temecula, CA
+Thermal, CA
+Thousand Palms, CA
+Torrance, CA
+Universal City, CA
+Valencia, CA
+Van Nuys, CA
+Venice, CA
+Vernon, CA
+Walnut, CA
+West Covina, CA
+West Hollywood, CA
+West Los Angeles, CA
+Westlake Village, CA
+Whitewater, CA
+Whittier, CA
+Wildomar, CA
+Wilmington, CA
+Winchester, CA
+Woodland Hills, CA

@@ -1,0 +1,17 @@
+# Large raw data sources (too big for GitHub)
+Parcel_Data_2021_Table_*.csv
+California.geojson
+ParcelBasic.gdb/
+ParcelAttributed0225/
+Assessor_Tables0225/
+
+# Excel exports (can be regenerated)
+*.xlsx
+
+# Local tool configs/logs
+.claude/
+.playwright-mcp/
+
+# OS files
+.DS_Store
+Thumbs.db
