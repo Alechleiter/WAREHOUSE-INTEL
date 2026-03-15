@@ -5,9 +5,6 @@ ParcelBasic.gdb/
 ParcelAttributed0225/
 Assessor_Tables0225/
 
-# Excel exports (can be regenerated)
-*.xlsx
-
 # Local tool configs/logs
 .claude/
 .playwright-mcp/
